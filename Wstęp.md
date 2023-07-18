@@ -1,0 +1,1 @@
+Niniejsza dokumentacja jest zbiorem podstawowych informacji projektowych o aplikacji CurrencyGoldCalc (dalej: Program, Aplikacja).
